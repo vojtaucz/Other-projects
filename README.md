@@ -3,7 +3,7 @@
 [← Back to my profile](https://github.com/vojtaucz)
 
 #
-**[Maze Slayer](https://github.com/vojtaucz/Fitlocker)**
+**[Maze Slayer](https://github.com/vojtaucz/MazeSlayer)**
 
 A simple game written in plain python that I did in 1 year of studying high school.
 
